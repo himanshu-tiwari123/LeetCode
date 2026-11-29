@@ -921,10 +921,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/himanshu-tiwari123/LeetCode/tree/master/0200-number-of-islands) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/himanshu-tiwari123/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [2076-process-restricted-friend-requests](https://github.com/himanshu-tiwari123/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/himanshu-tiwari123/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [2076-process-restricted-friend-requests](https://github.com/himanshu-tiwari123/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 ## Minimax
 |  |
 | ------- |
