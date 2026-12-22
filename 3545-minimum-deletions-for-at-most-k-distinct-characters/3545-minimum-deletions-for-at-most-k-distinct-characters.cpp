@@ -14,22 +14,8 @@ public:
             return 0;
         }
 
-        // cout << distinct_chars << "\n";
-
-        int to_remove = distinct_chars - k;
-
         sort(freq.begin(), freq.end());
 
-        int ans = 0;
-
-        for (int i = 0; i < 26; i++) {
-            // cout << freq[i] << " ";
-            if (freq[i] > 0 and to_remove) {
-                ans += freq[i];
-                to_remove--;
-            }
-        }
-
-        return ans;
+        return accumulate(freq.begin(), freq.end() - k, 0);
     }
 };
