@@ -938,6 +938,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/himanshu-tiwari123/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1791-find-center-of-star-graph](https://github.com/himanshu-tiwari123/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/himanshu-tiwari123/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 ## Minimax
 |  |
