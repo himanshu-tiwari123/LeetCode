@@ -3,21 +3,10 @@ class Solution {
 #define pb push_back
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_map<int, vector<int>> adj;
-
-        for (auto& it : edges) {
-            int u = it[0], v = it[1];
-            adj[u].pb(v);
-            adj[v].pb(u);
+        if (edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]) {
+            return edges[0][0];
         }
 
-        for (auto& it : adj) {
-            auto u = it.first;
-            auto& v = it.second;
-            if (v.size() > 1)
-                return u;
-        }
-
-        return 0;
+        return edges[0][1];
     }
 };
