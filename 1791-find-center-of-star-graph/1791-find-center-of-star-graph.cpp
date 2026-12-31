@@ -1,15 +1,14 @@
+// #define  pb push_back
 class Solution {
-    // using pb = push_back();
-    // #define push_back() pb;
-
+#define pb push_back
 public:
     int findCenter(vector<vector<int>>& edges) {
         unordered_map<int, vector<int>> adj;
 
         for (auto& it : edges) {
             int u = it[0], v = it[1];
-            adj[u].push_back(v);
-            adj[v].push_back(u);
+            adj[u].pb(v);
+            adj[v].pb(u);
         }
 
         for (auto& it : adj) {
